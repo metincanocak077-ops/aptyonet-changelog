@@ -2,6 +2,53 @@
 
 Apt Yönet apartman ve site yönetim programına eklenen yenilikler ve yapılan iyileştirmeler. En yeni sürüm en üsttedir.
 
+## v1.6 — 20–21 Aralık 2026
+
+Banka ekstresi eşleştirme daha esnek hale geldi, Yönetim Özeti 12 aylık tabloyla ve yeni PDF çıktısıyla genişledi, Toplu İşlemler yeni süzgeçlere kavuştu. Sayaçlar, Bütçe, Telefon Rehberi, Destek Talepleri ve Puantaj ekranları yeni görünüme taşındı.
+
+#### Banka ekstresi eşleştirme
+- Site para biriminden farklı bir bankadan (örneğin Euro sitede TL hesap) gelen ödeme, güncel kurla dövizli tahsilat olarak eklenebilir; kur veya borçtan düşecek tutar elle de yazılabilir.
+- Tahsilat eklerken "Hangi borçlara düşsün?" seçeneği: sakinin açık borçları listelenir; otomatik (eskiden yeniye) ya da borçlar elle seçilerek düşülür, gecikme sıfırlanabilir veya değiştirilebilir.
+- Cari hesaba ait olmayan banka hareketleri (faiz geliri, banka masrafı, para girişi/çıkışı) doğrudan eşleştirme ekranından işlenir; kategori renkli listeden seçilir.
+- Açıklamaya "Banka:" öneki eklenmez, bankadan gelen açıklama aynen yazılır.
+- Pencereler dışarı tıklayınca kapanmaz, girilen bilgi kaybolmaz.
+
+#### Yönetim Özeti
+- Aylık özet açılışta bu ayı gösterir ve geçen ayla karşılaştırır.
+- Son 12 ay tablosu: ay ay kesilen aidat, tahsilat, gider, fark ve tahsilat oranı.
+- En çok borcu olan sakinler (kaç aydır geciktiği ile) ve dönemin en büyük giderleri.
+- PDF ve Yazdır baştan yapıldı: ekrandaki özet kutuları, 12 ay tablosu ve listeler çıktıda da var; hangi bölümlerin çıktıya gireceği seçilebilir.
+
+#### Toplu İşlemler
+- Kısmen ödenmiş borçlar da listede, sarı rozetle görünür; bunlar silme, aktarma ve gecikme sabitlemede güvenlik için atlanır.
+- Yeni süzgeçler: ödeme durumu, toplam borcu en az, gecikmiş aidat en az, sadece gecikmesi olanlar.
+- "Kişi bazında" görünüm: her sakin tek satırda; seçince o kişinin tüm borçları seçilir.
+- Süzgeç seçince liste anında gelir, "Filtrele" düğmesine gerek kalmadı; seçili tutar tüm sayfalardaki seçimleri sayar.
+
+#### Sayaçlar
+- Rapor sayfası yenilendi: 12 aylık grafik, daire daire tablo, Yazdır ve Excel.
+- Sayaç yönetimi sayfalı tabloya geçti; okuması olmayan sayaçlar toplu silinebilir.
+- Sayaç değişiminde ayın faturası kesilmişse kapanış okuması sonraki aya yazılır.
+- Euro sitelerde fatura ve tarifeler site para biriminde gösterilir.
+
+#### Personel
+- Maaş/SGK eklerken aylık ücret ve "{Ay} maaşı" açıklaması kendiliğinden dolar; puantaja göre ödenecek tutar bilgi olarak gösterilir.
+- Personel ve tedarikçiye verilen avans, açık alacaklara sonradan mahsup edilebilir.
+- İşten ayrılmış personel görev ekranlarında gösterilmez.
+
+#### Yeni görünüm
+- Bütçe, Telefon Rehberi, Destek Talepleri ve Puantaj pencereleri yeni görünüme taşındı.
+- Destek taleplerinde SMS bildirimi kaldırıldı (yalnız e-posta).
+
+#### Düzeltmeler
+- Gün Sonu raporunda bankadan yapılan gider ödemeleri artık Havale sütununda görünür (eskiden Nakit görünüyordu).
+- Rapor PDF ve yazdır çıktılarında tablo başlıkları gereksiz yüksek çıkıyordu, düzeltildi.
+- Özel Rapor'daki Gelir-Gider tablosu yalnızca Diğer Gelirler modülü açık sitelerde gösterilir.
+- Personeller raporu aktif personeli eksiksiz listeler.
+- Üç nokta menülerinin bazı sayfalarda açılıp kapanmaması düzeltildi.
+
+---
+
 ## v1.5 — 1–19 Aralık 2026
 
 Aralık 2026 sürümü; günlük görevler, puantaj ve yasal bordro, doğum günleri, banka ekstresi eşleştirme, toplu tahsilat ve toplu gider gibi yeni özellikler getiriyor. Sakin paneli baştan yeni bir görünüme kavuştu, bütçe ve raporlar bölümü ise önemli ölçüde genişledi.
