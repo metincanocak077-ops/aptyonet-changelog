@@ -2,6 +2,82 @@
 
 Apt Yönet apartman ve site yönetim programına eklenen yenilikler ve yapılan iyileştirmeler. En yeni sürüm en üsttedir.
 
+## v1.7 — 22–24 Aralık 2026
+
+Hesaplar, Daireler, Aidatlar ve Giderler listeleri yeni görünüme kavuştu; satıra tıklayınca açılan yan pencereyle kişinin bakiyesi ve açık borçları tek bakışta görülüyor. Tahsilat pencereleri sadeleşti, banka ekstresi eşleştirmede banka masrafı gönderene yansıtılabiliyor. Teklif bütçesi, tedarikçi mutabakatı, çok dilli SMS ve sayfa yenilemeden tema değişimi eklendi.
+
+#### Hesaplar ve Daireler
+- Hesaplar ve Daireler listeleri yeni görünümde: sayılı hazır kutular (borçlu, vadesi geçen, alacaklı, kiracılı, boş…), süzgeç paneli ve etiketler; sayfa yenilense de süzgeçler hatırlanır.
+- Satıra tıklayınca yan pencere açılır: bakiye, açık borçlar, iletişim, Tahsilat / WhatsApp düğmeleri; ok tuşlarıyla önceki/sonraki kişiye geçilir.
+- Gecikme faizi ayrı sütunda; "Gecikme faizi olanlar" süzgeci eklendi. Bakiyenin üzerine gelince borcun yaşı görünür.
+- Daire numaraları tüm sistemde 01–09 biçiminde.
+- Daire detay sayfası yenilendi: kat maliki ve kiracı kutuları, daire bilgileri, eski sakinler tablosu ve notlar. Eski sakini geri getirme düğmesi belirgin hale geldi.
+- Daire Toplu Güncelle blok seçerek çalışır; daire tipi ve kat toplu değiştirilebilir (hesabı olmayan dairelerde de). Tip, kat ve eksik bilgiye göre süzgeç, daire no araması (40-60 gibi aralıkla) ve seçilenlere toplu yazma çubuğu var.
+- Sakin, tedarikçi ve personel ekle/düzenle pencereleri yeni görünümde. Şehir ve ilçe listeden seçilir (81 il, 973 ilçe).
+
+#### Tedarikçiler
+- Tedarikçiye e-posta, vergi dairesi/no, hizmet alanı, varsayılan gider kategorisi ve ödeme vadesi eklenebilir; Gider Ekle bu bilgileri kendiliğinden doldurur.
+- Tedarikçi çalışanları (ad, görev, telefon, e-posta, yetkili kişi) kaydedilebilir.
+- Cari hesap mutabakatı: mutabakat mektubu PDF'i ve ekstre eki, imzalı dosya yükleme, mutabık / değil sonucu.
+
+#### Aidatlar, Giderler ve Tahsilat
+- Aidatlar ve Giderler sayfaları yeni görünümde: özet kartları, sayılı durum sekmeleri, sayfa içi süzgeç paneli, satıra tıklayınca detay.
+- Tüm tahsilat pencerelerinde sakinin açık borçları listelenir; otomatik (eskiden yeniye) ya da elle seçilerek düşülür, gecikme sıfırlanabilir veya değiştirilebilir.
+- Ödeme şekli kasadan kendiliğinden gelir (banka → Havale, kasa → Nakit); ayrıca seçmek gerekmez.
+- "Banka kesintisi var" seçeneği: gönderilen ile hesaba geçen arasındaki fark tahsilatta not edilir.
+- Hesap detayındaki Tahsilatlar görünümünde Kasa/Banka sütunu, yıl ara toplamları, kapattığı borçlar ve tek tıkla makbuz oluşturma var.
+- Makbuz dili gerçek bayraklı tek pencereden seçilir; numarası olmayan tahsilatta önce makbuz numarası önerilir.
+
+#### Banka ekstresi eşleştirme
+- Yurtdışından gelen havalenin banka masrafı gönderene yansıtılabilir: masraf bankaya "Banka Masrafı" olarak düşer, aynı tutar kişiye faizsiz borç yazılır ve gelen para önce bu borcu kapatır, kalanı mevcut borçlara gider. Masraf iki kez düşmez.
+- Tahsilat penceresinde kat maliki / kiracı seçimi standart hesap aramasıyla yapılır: daire ve isim birlikte görünür, "a2", isim, telefon ya da hesap numarasıyla aranır.
+- Banka açıklamasındaki fazla boşluklar temizlenerek yazılır.
+
+#### Kasa ve Banka
+- Kasa detayında hareket süzgeci açılır panel oldu: anında güncelleme, arama, hazır dönemler, kaldırılabilir etiketler.
+- Kasa ekstresinde her tür seçeneği yalnız kendi türünü gösterir; Banka Masrafları, Diğer Gelirler ve Devir seçenekleri eklendi.
+- Özel kasa sayfasında Yazdır, PDF ve Excel.
+- Kasa transfer detayı yeni görünümde.
+
+#### Bütçe
+- Aynı yıl için birden fazla bütçe hazırlanabilir.
+- Teklif bütçesi: başka bir siteye teklif vermek için emsal sitenin giderlerinden veya bütçesinden, daire sayısına oranlanmış bütçe ve daire başı aylık aidat. Sakinlere görünmez.
+
+#### SMS, e-posta ve bildirimler
+- SMS sistem şablonları 7 dilde; her kişiye kendi dilinde gider. "Geciken Borç Uyarısı" şablonu eklendi.
+- NetGSM API anahtarı girilirse Rusça, Arapça ve emojili SMS'ler doğru harflerle gider.
+- Bildirim kayıtları ve gönderim geçmişi yeni görünümde: durum kutuları, kanal düğmeleri, arama, hata sebebi satırda.
+- SMS başlığında nokta, tire ve & kullanılabilir; SMS'e HTML kalıntısı gitmez.
+- Yeni {login} alanı giriş sayfasının adresini verir.
+
+#### Görünüm ve kullanım
+- Yeni Görünüm paneli: mod, tema, menü ve genişlik sayfa yenilenmeden değişir; Arapçada sağdan sola.
+- Açık/koyu tema tek tıkla, sayfa yenilenmeden değişir.
+- Telefonda pencereler tam ekran açılır, boşluğa tıklayınca kapanmaz; özet kartları alt alta.
+- Raporlar sayfasında son açılan 3 rapor üstte.
+- Sistem Günlüğü yeni görünümde; alt yönetici ve denetçi işlemleri kişi adıyla görünür.
+- Aile üyelerinde kan grubu ve yakınlık listeden seçilir.
+
+#### Üyelik
+- Üyelik iptali panelden yapılabilir: telefona onay kodu ve şifre ile; iptal öncesi devir dosyası indirme önerilir.
+
+#### Düzeltmeler
+- Site sıfırlandıktan sonra ana sayfadaki Kasa ve Bankalarım ve Tahsilat Durumu kutuları eski rakamları göstermiyor.
+- Site sıfırlamada süper admin kullanıcı hesabına geçmişken sitenin sahibinin şifresi istenmiyor; yalnız kendi doğrulama kodu soruluyor.
+- Bildirimden başka siteye geçince üst çubukta eski sitenin adı kalmıyor.
+- Gecikmesi düşen ve kalanı sıfırlanan borç kapanır; vadesi gelmemiş borçta eski gecikme sıfırlanır.
+- Üyelik sayfasında TL tutarlar site para birimiyle görünüyordu, düzeltildi.
+- Uzun raporların PDF ve yazdır çıktısı artık hata vermiyor.
+- Kasa detayında arama kutusu çalışıyor.
+- Aynı tarayıcıda birden fazla hesap "30 gün hatırla" ile hatırlanabiliyor.
+- Silinmiş kategoriler aidat ve gider listelerinde çıkmıyor.
+
+#### Güvenlik
+- Yüklenen dosyaların türü içeriğinden kontrol edilir; yükleme klasöründe kod çalıştırılamaz.
+- Not alanı en fazla 500 karakter.
+
+---
+
 ## v1.6 — 20–21 Aralık 2026
 
 Banka ekstresi eşleştirme daha esnek hale geldi, Yönetim Özeti 12 aylık tabloyla ve yeni PDF çıktısıyla genişledi, Toplu İşlemler yeni süzgeçlere kavuştu. Sayaçlar, Bütçe, Telefon Rehberi, Destek Talepleri ve Puantaj ekranları yeni görünüme taşındı.
